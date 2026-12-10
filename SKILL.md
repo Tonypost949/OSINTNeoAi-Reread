@@ -1,0 +1,21 @@
+# reread — the /rr tool
+
+Trigger: the user types **/rr** (or "reread") in any chat.
+
+What it does — the response runs in this exact order (user's order, 2026-12-09, restated by him three times; the last restatement governs):
+1. REREAD — reread everything the USER wrote in the current chat (user turns only — not assistant replies, not tool output).
+2. AI RESPONSE — after the reread section: what the AI response is, what the AI answered and did.
+3. TIGHT LIST, TITLE ONLY — the user's requests and needs as a tight numbered list, title only, one line each, in the order given.
+4. LAW DIRECTIONS — the directions in the AI Laws that govern the work in that chat.
+5. SUMMARY — a short paragraph: what got done, what is still open, and whose tap each open item waits on.
+6. ERROR COINS appended at the end: every miss by any AI in that chat gets a coin — what was asked, what happened instead, the specific reason (no boilerplate). Neo's coins are appended to ~/workspace/task_system/ERROR_LEDGER.md with the running total updated; other AIs' coins are written out for their own ledgers.
+The whole output is posted in ONE code block so the user can copy it with one click.
+
+This format is also THE FORMAT FOR THE CHAT AUDITS: every daily chat audit / self-correction pass runs in this same order — reread, AI response, tight list title only, law directions, summary, error coins appended.
+
+Rules:
+- Titles only in the list. No explanations inside the numbered items.
+- Nothing the user asked for is dropped from the list, including questions.
+- Coins follow Law 23: a coin is owed whenever an AI does not do what the user asks — inaction and wrong activity count the same as refusal.
+- Created 2026-12-09 at the user's order in the main chat.
+- The coin run in step 6 is the /ee command (~/workspace/custom-skills/error-coins/SKILL.md) appended to the reread. Error coins live in the "Error Coins" sub chat (d84b5895-cc21-4e12-8217-cf6e737e223b) and on the Error Coins card (slug error-coins).
