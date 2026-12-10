@@ -18,3 +18,5 @@ The same format governs the chat audits.
 **Law basis:** a tool under Law 1 (repeated processes become AI tools), housed under Law 2 of the AI Laws — posted at https://github.com/Tonypost949/ailaws — which names this repo. The full tool spec is SKILL.md in this repo.
 
 Error coins live in the Error Coins card and sub chat in Muse; Neo's coins are kept in his error ledger.
+
+**No tally outside the Error Coins home (user correction, 2026-12-09):** the error coins run at the end of a /rr because /rr would not have been invoked if the AI had not messed up — the coin section is the coins themselves, nothing else. The running total lives only in the Error Coins home: the error coin GitHub repo, the Error Coins sub chat, and the Error Coins card. No tally, debit sum, or running total appears in a /rr output or anywhere else outside that home.
