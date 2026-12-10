@@ -11,6 +11,10 @@ The reread tool. Invoked as **/rr** in any chat, the AI rereads everything the u
 
 The same format governs the chat audits.
 
+## Why this tool exists
+
+/rr is used because the user feels the AI missed something. When /rr is invoked, the AI should be aware that it likely missed something — and look for it. The reread is not a formality: it is the AI checking its own work against everything the user actually asked for, hunting for what got dropped, skipped, or done wrong.
+
 **Law basis:** a tool under Law 1 (repeated processes become AI tools), housed under Law 2 of the AI Laws — posted at https://github.com/Tonypost949/ailaws — which names this repo. The full tool spec is SKILL.md in this repo.
 
 Error coins live in the Error Coins card and sub chat in Muse; Neo's coins are kept in his error ledger.
