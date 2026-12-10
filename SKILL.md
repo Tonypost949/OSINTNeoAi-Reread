@@ -2,6 +2,8 @@
 
 Trigger: the user types **/rr** (or "reread") in any chat.
 
+Why it exists: /rr is used because the user feels the AI missed something. The AI running /rr should be aware that it likely missed something — and look for it. The reread is the AI checking its own work against everything the user actually asked for, hunting for what got dropped, skipped, or done wrong. It is not a formality.
+
 What it does — the response runs in this exact order (user's order, 2026-12-09, restated by him three times; the last restatement governs):
 1. REREAD — reread everything the USER wrote in the current chat (user turns only — not assistant replies, not tool output).
 2. AI RESPONSE — after the reread section: what the AI response is, what the AI answered and did.
